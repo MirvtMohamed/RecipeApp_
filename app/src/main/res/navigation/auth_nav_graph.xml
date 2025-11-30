@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_nav_graph"
+    app:startDestination="@id/splashScreenFragment">
+
+    <fragment
+        android:id="@+id/splashScreenFragment"
+        android:name="com.example.recipeapp.authentication.SplashScreenFragment"
+        android:label="fragment_splash_screen"
+        tools:layout="@layout/fragment_splash_screen" />
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.recipeapp.authentication.login.view.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" />
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.example.recipeapp.authentication.signup.view.SignupFragment"
+        android:label="fragment_signup"
+        tools:layout="@layout/fragment_signup" />
+    <activity
+        android:id="@+id/recipeActivity"
+        android:name="com.example.recipeapp.RecipeActivity"
+        android:label="activity_recipe"
+        tools:layout="@layout/activity_recipe" >
+        <argument
+            android:name="userEmail"
+            app:argType="string"
+            android:defaultValue=""
+            app:nullable="true" />
+    </activity>
+    <action
+        android:id="@+id/action_global_splashScreenFragment"
+        app:destination="@id/splashScreenFragment" />
+    <action
+        android:id="@+id/action_global_loginFragment"
+        app:destination="@id/loginFragment" />
+    <action
+        android:id="@+id/action_global_signupFragment"
+        app:destination="@id/signupFragment" />
+    <action
+        android:id="@+id/action_global_recipeActivity"
+        app:destination="@id/recipeActivity" />
+</navigation>

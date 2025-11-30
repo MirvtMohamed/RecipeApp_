@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/recipe_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <argument
+        android:name="Data"
+        app:argType="com.example.recipeapp.base.parce_data.Data" />
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.recipeapp.search.view.SearchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search" />
+    <fragment
+        android:id="@+id/mealDetailsFragment"
+        android:name="com.example.recipeapp.meal_details.view.MealDetailsFragment"
+        android:label="fragment_meal_details"
+        tools:layout="@layout/fragment_meal_details" >
+        <argument
+            android:name="data"
+            app:argType="com.example.recipeapp.base.parce_data.Data" />
+    </fragment>
+    <fragment
+        android:id="@+id/favouriteFragment"
+        android:name="com.example.recipeapp.favourite.view.FavouriteFragment"
+        android:label="fragment_favourite"
+        tools:layout="@layout/fragment_favourite" />
+    <action
+        android:id="@+id/action_global_favouriteFragment"
+        app:destination="@id/favouriteFragment" />
+    <action
+        android:id="@+id/action_global_searchFragment"
+        app:destination="@id/searchFragment" />
+    <action
+        android:id="@+id/action_global_mealDetailsFragment"
+        app:destination="@id/mealDetailsFragment" />
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.recipeapp.home.view.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" />
+    <activity
+        android:id="@+id/authActivity"
+        android:name="com.example.recipeapp.authentication.AuthActivity"
+        android:label="activity_auth"
+        tools:layout="@layout/activity_auth" />
+    <action
+        android:id="@+id/action_global_authActivity"
+        app:destination="@id/authActivity" />
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.recipeapp.about.view.AboutFragment"
+        android:label="fragment_about"
+        tools:layout="@layout/fragment_about" />
+    <action
+        android:id="@+id/action_global_aboutFragment"
+        app:destination="@id/aboutFragment" />
+</navigation>

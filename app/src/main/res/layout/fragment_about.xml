@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".about.view.AboutFragment">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/aboutGuidLine1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.05" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/aboutGuidLine2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.05" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/aboutGuidLine3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.95" />
+
+    <ImageView
+        android:id="@+id/aboutBackIcon"
+        android:layout_width="48dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="@string/back_icon"
+        android:src="@drawable/back_icon1"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toTopOf="@+id/aboutGuidLine1" />
+
+    <ImageView
+        android:id="@+id/app_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/app_icon"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toTopOf="@+id/aboutGuidLine1"
+        app:srcCompat="@mipmap/ic_launcher" />
+
+    <TextView
+        android:id="@+id/aboutRecipeTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/about_recipe"
+        android:textColor="@color/Cool_Red"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/app_icon" />
+
+    <TextView
+        android:id="@+id/aboutRecipe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="@string/about_app"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/aboutRecipeTitle" />
+
+    <TextView
+        android:id="@+id/versionTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/app_version"
+        android:textColor="@color/Cool_Red"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/aboutRecipe" />
+
+    <TextView
+        android:id="@+id/appVersion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="@string/current_version_1_0_0"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/versionTitle" />
+
+    <TextView
+        android:id="@+id/productionTeamTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/production_team"
+        android:textColor="@color/Cool_Red"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/appVersion" />
+
+    <LinearLayout
+        android:id="@+id/productionTeam"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/aboutGuidLine3"
+        app:layout_constraintStart_toStartOf="@+id/aboutGuidLine2"
+        app:layout_constraintTop_toBottomOf="@+id/productionTeamTitle">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:padding="5dp"
+            android:layout_height="wrap_content"
+            android:text="@string/mina"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/Cool_Red" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:padding="5dp"
+            android:layout_height="wrap_content"
+            android:text="@string/mirvt"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/Cool_Red" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:text="@string/mohamed"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/Cool_Red" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mostafa"
+            android:padding="5dp"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/Cool_Red" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
